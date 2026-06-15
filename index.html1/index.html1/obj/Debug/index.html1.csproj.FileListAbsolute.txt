@@ -1,0 +1,4 @@
+C:\Users\CompuWay\OneDrive\Documents\Visual Studio 2010\Projects\index.html1\index.html1\bin\index.html1.dll
+C:\Users\CompuWay\OneDrive\Documents\Visual Studio 2010\Projects\index.html1\index.html1\bin\index.html1.pdb
+C:\Users\CompuWay\OneDrive\Documents\Visual Studio 2010\Projects\index.html1\index.html1\obj\Debug\index.html1.dll
+C:\Users\CompuWay\OneDrive\Documents\Visual Studio 2010\Projects\index.html1\index.html1\obj\Debug\index.html1.pdb
